@@ -1,0 +1,115 @@
+<div class="page-shell">
+  <header class="topbar">
+    <a class="brand" href="#accueil" (click)="selectFace(0)">
+      <span class="brand-mark">C.</span>
+      <span>PORTFOLIO<span class="brand-dot">.</span></span>
+    </a>
+    <span class="availability"><span class="status-dot"></span>Disponible pour un poste junior</span>
+  </header>
+
+  <main id="accueil">
+    <section class="hero">
+      <div class="hero-copy">
+        @switch (activeFace) {
+          @case (0) {
+            <p class="eyebrow"><span class="eyebrow-line"></span>À PROPOS DE MOI</p>
+            <h1>Bonjour,<br />moi c'est <span class="accent">Carl.</span></h1>
+            <p class="hero-description">
+              Développeur web junior, titulaire des titres professionnels Développeur Web et Web Mobile
+              et Concepteur Développeur d'Applications. Je souhaite rejoindre une équipe, contribuer
+              à des projets concrets et continuer à progresser.
+            </p>
+            <div class="hero-actions">
+              <button class="primary-button" type="button" (click)="selectFace(1)">Découvrir mes projets <span aria-hidden="true">↗</span></button>
+              <button class="text-button" type="button" (click)="selectFace(3)">Mes compétences</button>
+            </div>
+            <div class="hero-skills"><span>Développement web</span><span>Applications</span><span>Travail en équipe</span></div>
+          }
+          @case (1) {
+            <p class="eyebrow"><span class="eyebrow-line"></span>MES RÉALISATIONS</p>
+            <h1>Des idées,<br />du code<span class="accent">.</span><br /><span class="heading-muted">Du concret.</span></h1>
+            <p class="hero-description">Des projets de formation et personnels qui me permettent de mettre en pratique la conception d'interfaces, le développement d'API et la gestion de données.</p>
+            <div class="project-preview"><span class="project-number">01</span><div><strong>PlayZone</strong><p>Application de gestion sportive — Angular, Node.js, Prisma et PostgreSQL</p></div></div>
+            <div class="project-preview"><span class="project-number">02</span><div><strong>FindMyPet</strong><p>Application dédiée à la recherche d'animaux perdus — projet personnel</p></div></div>
+            <p class="content-note">Les détails et liens des dépôts pourront être ajoutés à chaque projet.</p>
+          }
+          @case (2) {
+            <p class="eyebrow"><span class="eyebrow-line"></span>FORMATION & EXPÉRIENCES</p>
+            <h1>Mon <span class="accent">parcours.</span></h1>
+            <p class="hero-description">Deux titres professionnels obtenus : Développeur Web et Web Mobile, puis Concepteur Développeur d'Applications.</p>
+            <div class="detail-block">
+              <h3>Diplômes et formations</h3>
+              <ul class="detail-list">
+                <li><strong>2025 – 2026</strong><span>Formation Concepteur Développeur d'Applications — Institut Marie-Thérèse Solacroup, Dinard (titre obtenu)</span></li>
+                <li><strong>2023 – 2025</strong><span>Formation Développeur Web et Web Mobile — Institut Marie-Thérèse Solacroup (titre obtenu)</span></li>
+                <li><strong>2022 – 2023</strong><span>Préparation aux métiers du numérique</span></li>
+                <li><strong>2012</strong><span>BTS Électrotechnique — Lycée Maupertuis, Saint-Malo</span></li>
+                <li><strong>2010 / 2008</strong><span>Bac Pro et BEP Électrotechnique — Lycée Maupertuis</span></li>
+              </ul>
+            </div>
+            <div class="detail-block">
+              <h3>Expériences professionnelles</h3>
+              <ul class="detail-list">
+                <li><strong>2023 – 2025</strong><span>Stages développeur chez Alkante : création d'un formulaire d'inscription en PHP / Symfony</span></li>
+                <li><strong>2019</strong><span>Carrefour : manutention et mise en rayon ; Société Rhodanienne de Topographie : géomètre ; CNR : manutention de chantier ; TIMAC : surveillance de quart et électromécanique ; AMIDS : entretien des haltes SNCF et espaces verts</span></li>
+                <li><strong>2010 – 2012</strong><span>Stages en électricité générale : artisans Salou et Legendre, entreprise Trémel</span></li>
+              </ul>
+            </div>
+            <div class="hero-actions"><a class="primary-button" href="assets/cv.pdf" target="_blank" rel="noopener noreferrer">Consulter mon CV PDF <span aria-hidden="true">↗</span></a></div>
+          }
+          @case (3) {
+            <p class="eyebrow"><span class="eyebrow-line"></span>COMPÉTENCES TECHNIQUES</p>
+            <h1>Concevoir.<br />Développer<span class="accent">.</span></h1>
+            <p class="hero-description">Les technologies et outils abordés au cours de mes formations, stages et projets.</p>
+            <div class="detail-block"><h3>Développement</h3><div class="hero-skills"><span>HTML / CSS</span><span>JavaScript</span><span>TypeScript</span><span>PHP</span><span>React</span><span>Angular</span><span>Node.js</span><span>Symfony</span></div></div>
+            <div class="detail-block"><h3>Données & outils</h3><div class="hero-skills"><span>SQL / NoSQL</span><span>MySQL</span><span>PostgreSQL</span><span>MongoDB</span><span>Git</span><span>Docker</span><span>Figma</span><span>WordPress</span></div></div>
+            <p class="content-note">Compétences présentées selon les technologies pratiquées et abordées dans mon parcours.</p>
+          }
+          @case (4) {
+            <p class="eyebrow"><span class="eyebrow-line"></span>RESTONS EN CONTACT</p>
+            <h1>Un projet ?<br /><span class="accent">Parlons-en.</span></h1>
+            <p class="hero-description">Je suis à la recherche d'un poste de développeur junior. Une période d'immersion professionnelle peut également être envisagée pour faciliter une première rencontre.</p>
+            <div class="detail-block"><h3>Coordonnées</h3><ul class="detail-list"><li><strong>E-mail</strong><a href="mailto:c.richard.dev@gmail.com">c.richard.dev@gmail.com</a></li><li><strong>Localisation</strong><span>Saint-Père (35430)</span></li><li><strong>Mobilité</strong><span>Permis B — véhicule personnel</span></li></ul></div>
+            <div class="hero-actions"><a class="primary-button" href="mailto:c.richard.dev@gmail.com">M'envoyer un e-mail <span aria-hidden="true">↗</span></a></div>
+            <p class="content-note">GitLab : le lien de ton profil pourra être ajouté ici et associé à un QR code.</p>
+          }
+          @case (5) {
+            <p class="eyebrow"><span class="eyebrow-line"></span>QUALITÉS & INFORMATIONS</p>
+            <h1>Au-delà du<br /><span class="accent">code.</span></h1>
+            <p class="hero-description">Je souhaite m'investir dans une équipe, apprendre au contact d'autres développeurs et participer activement à la réalisation des projets.</p>
+            <div class="detail-block"><h3>Savoir-être</h3><div class="hero-skills"><span>Rigueur</span><span>Sérieux</span><span>Capacité d'adaptation</span></div></div>
+            <div class="detail-block"><h3>Autres informations</h3><ul class="detail-list"><li><strong>Anglais</strong><span>Bonne compréhension écrite</span></li><li><strong>Mobilité</strong><span>Permis B et véhicule personnel</span></li></ul></div>
+            <div class="progress-status"><span class="status-dot"></span>En recherche d'une opportunité professionnelle</div>
+          }
+        }
+      </div>
+
+      <div class="cube-area">
+        <div class="cube-caption"><span class="caption-label">EXPLORER MON UNIVERS</span><span class="caption-index">{{ faces[activeFace].number }} / 06</span></div>
+        <div class="cube-stage" (pointerdown)="onPointerDown($event)" (click)="onStageClick($event)" (pointermove)="onPointerMove($event)" (pointerup)="onPointerUp()" (pointercancel)="onPointerUp()" (lostpointercapture)="onPointerUp()" [class.stage-dragging]="isDragging">
+          <div class="cube" [style.transform]="cubeTransform" [class.is-auto-rotating]="isAutoRotating" [class.is-dragging]="isDragging">
+            @for (face of faces; track face.id; let index = $index) {
+              <article class="cube-face" [attr.data-face-index]="index" [class.face-front]="face.position === 'front'" [class.face-right]="face.position === 'right'" [class.face-back]="face.position === 'back'" [class.face-left]="face.position === 'left'" [class.face-top]="face.position === 'top'" [class.face-bottom]="face.position === 'bottom'" [class.face-active]="activeFace === index" [attr.aria-hidden]="activeFace !== index">
+                <div class="face-topline"><span>{{ face.number }} — {{ face.label }}</span><span class="face-symbol" aria-hidden="true">@switch (face.id) { @case ('presentation') { ◈ } @case ('projets') { ⌘ } @case ('cv') { ↗ } @case ('skills') { &lt;/&gt; } @case ('contact') { &#64; } @case ('progress') { ✳ } }</span></div>
+                <div class="face-content">
+                  @switch (face.id) {
+                    @case ('presentation') {<span class="face-kicker">MON PROFIL</span><h2>Bonjour,<br />moi c'est <span>Carl.</span></h2><p>Développeur junior, titulaire des titres DWWM et CDA. Motivé par la conception d'applications utiles et bien pensées.</p><span class="face-hint">Découvrir mon univers ↓</span>}
+                    @case ('projets') {<span class="face-kicker">MES RÉALISATIONS</span><h2>Du concret<span>.</span></h2><div class="face-project"><strong>PlayZone</strong><span>Gestion sportive — Angular / Node.js</span></div><div class="face-project"><strong>FindMyPet</strong><span>Recherche d'animaux perdus</span></div><span class="face-hint">Projets de développement</span>}
+                    @case ('cv') {<span class="face-kicker">MON PARCOURS</span><h2>Apprendre.<br />Concevoir.<br /><span>Évoluer.</span></h2><p>Titres professionnels DWWM et CDA obtenus. Expérience de stage en PHP / Symfony.</p><a class="face-link" href="assets/cv.pdf" target="_blank" rel="noopener noreferrer">Consulter mon CV ↗</a>}
+                    @case ('skills') {<span class="face-kicker">MES OUTILS</span><h2>Construire<br />proprement<span>.</span></h2><div class="skill-list"><span>Angular</span><span>TypeScript</span><span>React</span><span>Node.js</span><span>PHP</span><span>Symfony</span><span>SQL</span><span>Docker</span></div>}
+                    @case ('contact') {<span class="face-kicker">ÉCHANGEONS</span><h2>On crée<br />quelque chose<br /><span>ensemble ?</span></h2><p>À la recherche d'un poste de développeur junior.</p><a class="face-link" href="mailto:c.richard.dev@gmail.com">Me contacter ↗</a>}
+                    @case ('progress') {<span class="face-kicker">MES ATOUTS</span><h2>Rigueur.<br /><span>Adaptabilité.</span></h2><p>Sérieux, capacité d'adaptation et bonne compréhension écrite de l'anglais.</p><span class="face-hint">Permis B · véhicule personnel</span>}
+                  }
+                </div>
+                <div class="face-bottomline"><span>PORTFOLIO PERSONNEL</span><span>{{ face.number }}</span></div>
+              </article>
+            }
+          </div>
+        </div>
+        <div class="cube-controls"><button class="arrow-button" type="button" aria-label="Face précédente" (click)="previousFace()">←</button><nav class="face-navigation" aria-label="Navigation du cube">@for (face of faces; track face.id; let index = $index) {<button type="button" [class.nav-active]="activeFace === index" [attr.aria-pressed]="activeFace === index" [attr.aria-label]="'Afficher : ' + face.label" (click)="selectFace(index)">{{ face.number }}</button>}</nav><button class="arrow-button" type="button" aria-label="Face suivante" (click)="nextFace()">→</button></div>
+        <p class="interaction-hint"><span aria-hidden="true">✳</span>Glisse pour faire tourner le cube · sélectionne une face avec les numéros</p>
+      </div>
+    </section>
+    <footer class="page-footer"><span>@Carl Richard<span class="accent">.</span></span><span>Développeur web & applications</span></footer>
+  </main>
+</div>
